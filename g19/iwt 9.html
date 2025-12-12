@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Beginner friendly blog about bike riding with CSS
+selector examples">
+<meta name="keywords" content="bike riding, cycling, blog, beginner CSS, HTML">
+<meta name="author" content="Apurav">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Bike Riding Blog</title>
+<!-- External CSS -->
+<link rel="stylesheet" href="stylee.css">
+<!-- Internal CSS -->
+<style>
+/* Internal CSS */
+p {
+font-size: 18px;
+}
+.highlight {
+color: green;
+font-weight: bold;
+}
+header {
+background: #0a4d92;
+color: white;
+text-align: center;
+padding: 15px;
+}
+nav a {
+margin-right: 15px;
+font-weight: bold;
+}
+/* Higher specificity example */
+#hero .highlight {
+color: red; /* overrides external .highlight */
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Bike Riding Adventures</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#">Tips</a>
+<a href="#">Gallery</a>
+</nav>
+</header>
+<section id="hero">
+<h2 class="highlight">Why I Love Bike Riding</h2>
+<p>Bike riding is fun, healthy, and a great way to explore nature.</p>
+</section>
+<section class="blog-box">
+<h3>Benefits of Cycling</h3>
+<p class="highlight">Cycling improves stamina and reduces stress.</p>
+<p>It keeps your body active and helps the environment.</p>
+</section>
+<section id="special-note">
+<p style="color: purple; font-weight: bold;">
+<!-- Inline CSS (highest priority) -->
+This special message uses inline CSS to override everything else!
+</p>
+</section>
+<footer>
+<p>© 2025 My Bike Blog</p>
+</footer>
+</body>
+</html>
